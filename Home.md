@@ -11,4 +11,4 @@ It helps you avoid repeating using same code across projects.
 * EasMe.Logging (.NET 6)
 * EasMe.System (.NET 6)
 * EasMe.Box (.NET Framework 4.8)
-** MessageBox helper for WinForm applications
+* * MessageBox helper for WinForm applications
