@@ -5,16 +5,16 @@ It helps you avoid repeating using same code across projects.
 
 
 # Table of Contents
-* EasMe (.NET 6)
+* [[EasMe|EasMe]] (.NET 6)
   * Base EasMe library project that contains various of classes such as Extensions and more
-* EasMe.Authorization (.NET 6)
+* [[EasMe.Authorization|EasMe.Authorization]] (.NET 6)
   * Authorization and Permission helper for AspNetCore applications
-* EasMe.EntityFrameworkCore (.NET 6)
+* [[EasMe.EntityFrameworkCore|EasMe.EntityFrameworkCore]] (.NET 6)
   * Repository Pattern implementation helper for EntityFrameworkCore
-* EasMe.Logging (.NET 6)
+* [[EasMe.Logging|EasMe.Logging]] (.NET 6)
   * Basic logger with configurations
-* EasMe.System (.NET 6)
+* [[EasMe.System|EasMe.System]] (.NET 6)
   * Windows System helper to fetch data from WinAPI.
   * It can be used to get client device information for Windows
-* EasMe.Box (.NET Framework 4.8)
+* [[EasMe.Box|EasMe.Box]] (.NET Framework 4.8)
   * MessageBox helper for WinForm applications
