@@ -10,7 +10,7 @@ It helps you avoid repeating using same code across projects.
 * EasMe.Authorization (.NET 6)
   * Authorization and Permission helper for AspNetCore applications
 * EasMe.EntityFrameworkCore (.NET 6)
-  * Repository Pattern for EntityFrameworkCore
+  * Repository Pattern implementation helper for EntityFrameworkCore
 * EasMe.Logging (.NET 6)
   * Basic logger with configurations
 * EasMe.System (.NET 6)
