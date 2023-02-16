@@ -4,7 +4,7 @@ EasMe is collection of libraries to help with small stuff that needs to be in mo
 It helps you avoid repeating using same code across projects.
 
 
-## Table of Contents
+# Table of Contents
 * EasMe (.NET 6)
   * Base EasMe library project that contains various of classes such as Extensions and more
 * EasMe.Authorization (.NET 6)
