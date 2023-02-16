@@ -1,0 +1,1 @@
+Authorization and Permission helper for AspNetCore applications
