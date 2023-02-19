@@ -1,4 +1,4 @@
-# IResult
+# Result
 A readonly struct to implement Result
 
 
@@ -47,7 +47,7 @@ var exampleErrorResult = Result.Error(2,"ValidationError","Username is too short
 var exampleFatalResult = Result.Fatal(100,"DbInternalError");
 ```
 
-# IResultData<{T}>
+# ResultData<{T}>
 A readonly struct to implement IResultData<{T}>
 
 ## Definition
