@@ -16,5 +16,7 @@ It helps you avoid repeating using same code across projects.
 * [[EasMe.System|EasMe.System]] (.NET 6)
   * Windows System helper to fetch data from WinAPI.
   * It can be used to get client device information for Windows
+* [[EasMe.Result|EasMe.Result]] (.NET 6)
+  * Result object implementation to replace Exception throw with Domain Driven Design
 * [[EasMe.Box|EasMe.Box]] (.NET Framework 4.8)
   * MessageBox helper for WinForm applications
