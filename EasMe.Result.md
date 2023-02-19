@@ -56,7 +56,7 @@ Inherits from IResult and addition to that implements nullable Data property
 T? Data { get; init; }
 ```
 
-## Static Methods to create Result 
+## Static Methods to create ResultData<{T}>
 ```c#
 public static ResultData<T> Success(T data);
 public static ResultData<T> Success(T data,string operationName);
@@ -64,7 +64,7 @@ public static ResultData<T> Warn(ushort rv, object errorCode, params string[] er
 public static ResultData<T> Error(ushort rv, object errorCode, params string[] errors);
 public static ResultData<T> Fatal(ushort rv, object errorCode, params string[] errors);
 ```
-## Other Methods in IResultData<{T}>
+## Other Methods in ResultData<{T}>
 ```c#
 //Rv value sometimes can be a security leak so when returning Result from API its better to send it without Rv (Return Value)
 public ResultData<T> WithoutRv();
@@ -92,4 +92,39 @@ var exampleSuccessResult = Result.Success("Auth.Login");
 var exampleWarnResult = Result.Warn(1,"Auth.Login","User is deleted");
 var exampleErrorResult = Result.Error(2,"ValidationError","Username is too short");
 var exampleFatalResult = Result.Fatal(100,"DbInternalError");
+```
+
+
+## Real Usage Examples
+```c#
+public ResultData<User> GetUser(int id)
+{
+  var user = new User(); 
+  //Fill user with from Database
+  if(user is null)
+  {
+   return Result.Warn(1,"User is not exist"); //Result is converted to ResultData with implicit operator
+  }
+  if(!user.IsValid)
+  {
+   return Result.Warn(2,"User is not valid"); //Result is converted to ResultData with implicit operator
+  }
+  if(user.DeletedDate.HasValue)
+  {
+   return Result.Warn(3,"User is deleted"); //Result is converted to ResultData with implicit operator
+  }
+  return user; //User is converted to ResultData<User> and if user is not null ResultData status will be success
+}
+
+public Result UpdateUser(User user)
+{
+  var userExists = _db.CheckIfUserExists(user.Id);
+  if(!userExists)
+  { 
+   return Result.Warn(1, "User not exists);
+  }
+  return true; //Will return base Result Success
+  //Or
+  return Result.Success("UpdateUser");
+}
 ```
