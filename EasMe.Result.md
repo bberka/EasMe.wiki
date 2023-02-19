@@ -1,6 +1,7 @@
 # Result
 A readonly struct to implement Result
 
+You can also check [Ardalis.Result](https://github.com/ardalis/Result)
 
 ## Definition
 ```c#
